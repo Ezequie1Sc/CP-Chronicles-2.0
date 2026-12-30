@@ -113,6 +113,7 @@ December Phase Contributors
 | Dishan Mohil | DishanMohil |IIIT Allahabad |
 | Neer Patel | neerpatel2255 | VIT Chennai |
 | Sameer | s4meer-dev | KLH University |
+| Orlando Ezequiel Salazar Cruz | Ezequie1Sc | Instituto Tecnológico Superior de Calkiní, Campeche (ITESCAM), Mexico |
 
 
 <!-- ADD ABOVE THIS -->
